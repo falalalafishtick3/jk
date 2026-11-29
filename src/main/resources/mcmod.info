@@ -1,0 +1,11 @@
+[
+  {
+    "modid": "jennycompanion",
+    "name": "Jenny-style Companion Mod",
+    "description": "A Minecraft-style companion, dialogue and relationship mod.",
+    "version": "${version}",
+    "mcversion": "1.12.2",
+    "authorList": ["Mod Creator"],
+    "credits": "Original companion mod project"
+  }
+]
